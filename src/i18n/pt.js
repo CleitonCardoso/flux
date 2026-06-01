@@ -1,0 +1,57 @@
+export default {
+  // ControlPanel
+  phase: 'Fase',
+  of: 'de',
+  colorsN: ({ n }) => `${n} cor${n > 1 ? 'es' : ''}`,
+  shapesN: ({ n }) => `${n} forma${n > 1 ? 's' : ''}`,
+  clearToAdvance: 'Limpe o tabuleiro para avançar',
+  maxLevel: 'Nível máximo!',
+  toNext: ({ pts }) => `+${pts.toLocaleString('pt-BR')} pts para próxima`,
+  time: 'Tempo',
+  score: 'Pontos',
+  musicOn: '🎵 Música: ON',
+  musicOff: '🎵 Música: OFF',
+  newGame: 'Novo Jogo',
+  bomb: 'Bomba',
+  bombArea: 'área 3 × 3',
+  buyBomb: 'Comprar — 100 pts',
+  useBomb: 'Usar Bomba',
+  cancel: 'Cancelar',
+  // GameOver
+  orphanTitle: 'Peça isolada 🔒',
+  orphanBody: 'Uma peça sem par nunca pode ser removida — tabuleiro bloqueado.',
+  shuffleWontHelp: 'Embaralhar não resolve — as mesmas peças continuariam.',
+  buyBombCta: '💣 Comprar bomba',
+  bombCostLabel: ({ pts }) => `custa ${pts.toLocaleString('pt-BR')} pts (90% do score)`,
+  noMovesTitle: 'Sem jogadas possíveis!',
+  noMovesBody: 'Nenhum grupo de 2+ peças restante.',
+  shuffle: '🔄 Embaralhar (−50% pts)',
+  // StatusBar
+  bombModeHint: 'Clique onde usar a bomba 💣',
+  singleHint: 'Clique novamente para selecionar vizinhos iguais',
+  piecesHint: ({ n }) => `${n} peças — clique para explodir 💥`,
+  // Victory
+  youWon: 'Você venceu!',
+  preparingLevel: ({ n }) => `Preparando fase ${n}…`,
+  // LevelBanner
+  phaseWord: 'Fase',
+  levelMsg1: 'Bom começo!',
+  levelMsg2: ({ size }) => `Grade ${size}×${size} — nova cor!`,
+  levelMsg3: ({ n }) => `Nova forma! ${n} formas agora`,
+  levelMsg15: '⏱ Cronômetro ativado!',
+  levelMsgHigh: ({ size, colors, shapes }) =>
+    `${size}×${size} · ${colors} cores · ${shapes} formas`,
+  continueMsg: 'Continue!',
+  // Instructions
+  hint1: 'Selecione vizinhos da mesma forma e cor',
+  hint2: 'Clique novamente para explodir',
+  hint3: 'Bombas explodem uma área 3 × 3',
+  hint4: 'Grupos maiores = mais pontos',
+  // Accessibility
+  boardLabel: 'Tabuleiro de jogo',
+  cellLabel: ({ shape, r, c }) => `${shape} em ${r},${c}`,
+  cellLocked: 'bloqueado',
+  cellEmpty: 'vazio',
+  sphere: 'esfera', cube: 'cubo', pyramid: 'pirâmide',
+  crystal: 'cristal', star: 'estrela', ring: 'anel',
+};

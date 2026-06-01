@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(code C:\\\\Users\\\\cleit\\\\OneDrive\\\\Documentos\\\\fiap\\\\projetos\\\\flux *)",
+      "PowerShell(pip install *)",
+      "PowerShell(New-Item *)"
+    ]
+  }
+}

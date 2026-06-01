@@ -1,0 +1,57 @@
+export default {
+  // ControlPanel
+  phase: 'Nivel',
+  of: 'de',
+  colorsN: ({ n }) => `${n} color${n > 1 ? 'es' : ''}`,
+  shapesN: ({ n }) => `${n} forma${n > 1 ? 's' : ''}`,
+  clearToAdvance: 'Limpia el tablero para avanzar',
+  maxLevel: '¡Nivel máximo!',
+  toNext: ({ pts }) => `+${pts.toLocaleString('es')} pts para siguiente`,
+  time: 'Tiempo',
+  score: 'Puntos',
+  musicOn: '🎵 Música: ON',
+  musicOff: '🎵 Música: OFF',
+  newGame: 'Nuevo Juego',
+  bomb: 'Bomba',
+  bombArea: 'área 3 × 3',
+  buyBomb: 'Comprar — 100 pts',
+  useBomb: 'Usar Bomba',
+  cancel: 'Cancelar',
+  // GameOver
+  orphanTitle: 'Pieza aislada 🔒',
+  orphanBody: 'Una pieza sin par no puede eliminarse — tablero bloqueado.',
+  shuffleWontHelp: 'Mezclar no ayuda — quedarían las mismas piezas.',
+  buyBombCta: '💣 Comprar bomba',
+  bombCostLabel: ({ pts }) => `cuesta ${pts.toLocaleString('es')} pts (90% del score)`,
+  noMovesTitle: '¡Sin jugadas posibles!',
+  noMovesBody: 'No quedan grupos de 2+ piezas.',
+  shuffle: '🔄 Mezclar (−50% pts)',
+  // StatusBar
+  bombModeHint: '¡Haz clic donde usar la bomba 💣!',
+  singleHint: 'Haz clic de nuevo para seleccionar vecinos iguales',
+  piecesHint: ({ n }) => `${n} pieza${n !== 1 ? 's' : ''} — ¡haz clic para explotar 💥!`,
+  // Victory
+  youWon: '¡Ganaste!',
+  preparingLevel: ({ n }) => `Preparando nivel ${n}…`,
+  // LevelBanner
+  phaseWord: 'Nivel',
+  levelMsg1: '¡Buen comienzo!',
+  levelMsg2: ({ size }) => `¡Cuadrícula ${size}×${size} — nuevo color!`,
+  levelMsg3: ({ n }) => `¡Nueva forma! ${n} formas ahora`,
+  levelMsg15: '⏱ ¡Cronómetro activado!',
+  levelMsgHigh: ({ size, colors, shapes }) =>
+    `${size}×${size} · ${colors} colores · ${shapes} formas`,
+  continueMsg: '¡Continúa!',
+  // Instructions
+  hint1: 'Selecciona vecinos de la misma forma y color',
+  hint2: 'Haz clic de nuevo para explotar',
+  hint3: 'Las bombas explotan un área de 3 × 3',
+  hint4: 'Grupos más grandes = más puntos',
+  // Accessibility
+  boardLabel: 'Tablero de juego',
+  cellLabel: ({ shape, r, c }) => `${shape} en ${r},${c}`,
+  cellLocked: 'bloqueado',
+  cellEmpty: 'vacío',
+  sphere: 'esfera', cube: 'cubo', pyramid: 'pirámide',
+  crystal: 'cristal', star: 'estrella', ring: 'anillo',
+};

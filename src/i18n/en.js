@@ -1,0 +1,57 @@
+export default {
+  // ControlPanel
+  phase: 'Level',
+  of: 'of',
+  colorsN: ({ n }) => `${n} color${n > 1 ? 's' : ''}`,
+  shapesN: ({ n }) => `${n} shape${n > 1 ? 's' : ''}`,
+  clearToAdvance: 'Clear the board to advance',
+  maxLevel: 'Max level!',
+  toNext: ({ pts }) => `+${pts.toLocaleString('en')} pts to next`,
+  time: 'Time',
+  score: 'Score',
+  musicOn: '🎵 Music: ON',
+  musicOff: '🎵 Music: OFF',
+  newGame: 'New Game',
+  bomb: 'Bomb',
+  bombArea: '3 × 3 area',
+  buyBomb: 'Buy — 100 pts',
+  useBomb: 'Use Bomb',
+  cancel: 'Cancel',
+  // GameOver
+  orphanTitle: 'Isolated piece 🔒',
+  orphanBody: 'A piece with no match can never be removed — board locked.',
+  shuffleWontHelp: "Shuffling won't help — the same pieces would remain.",
+  buyBombCta: '💣 Buy a bomb',
+  bombCostLabel: ({ pts }) => `costs ${pts.toLocaleString('en')} pts (90% of score)`,
+  noMovesTitle: 'No moves left!',
+  noMovesBody: 'No group of 2+ pieces remaining.',
+  shuffle: '🔄 Shuffle (−50% pts)',
+  // StatusBar
+  bombModeHint: 'Click where to use the bomb 💣',
+  singleHint: 'Click again to select matching neighbours',
+  piecesHint: ({ n }) => `${n} piece${n !== 1 ? 's' : ''} — click to explode 💥`,
+  // Victory
+  youWon: 'You won!',
+  preparingLevel: ({ n }) => `Loading level ${n}…`,
+  // LevelBanner
+  phaseWord: 'Level',
+  levelMsg1: 'Good start!',
+  levelMsg2: ({ size }) => `${size}×${size} grid — new color!`,
+  levelMsg3: ({ n }) => `New shape! ${n} shapes now`,
+  levelMsg15: '⏱ Timer activated!',
+  levelMsgHigh: ({ size, colors, shapes }) =>
+    `${size}×${size} · ${colors} colors · ${shapes} shapes`,
+  continueMsg: 'Keep going!',
+  // Instructions
+  hint1: 'Select neighbours with the same shape and color',
+  hint2: 'Click again to explode',
+  hint3: 'Bombs explode a 3 × 3 area',
+  hint4: 'Bigger groups = more points',
+  // Accessibility
+  boardLabel: 'Game board',
+  cellLabel: ({ shape, r, c }) => `${shape} at ${r},${c}`,
+  cellLocked: 'locked',
+  cellEmpty: 'empty',
+  sphere: 'sphere', cube: 'cube', pyramid: 'pyramid',
+  crystal: 'crystal', star: 'star', ring: 'ring',
+};
